@@ -167,17 +167,17 @@ BatteryDischarging State    0x9A1 (2465)    4           0 / 1 / 10 / 11 (Off / O
 ### **`Other`**
 
 ```
-Description             type             entity      Unit
+Description                 type             entity      Unit
 
-Internal Temperature    0x171  (369)     1           1 °C
+Internal Temperature        0x171  (369)     1           1 °C
 
-PFC Status              0x6001 (24577)   1           0 / 1
-Boost Status            0x6002 (24578)   1           0 / 1
-ECO Mode Status         0x6003 (24579)   1           0 / 1 / 2 / 3
-WinterCharge Status     0x6006 (24582)   1           Seconds until activation
+PFC Status                  0x6001 (24577)   1           0 / 1
+Boost Status                0x6002 (24578)   1           0 / 1
+ECO Mode Status             0x6003 (24579)   1           0 / 1 / 2 / 3
+WinterCharge Status         0x6006 (24582)   1           Seconds until activation
 
-CloudStream Timestamp   0x6FFF (28671)   1
+CloudStream Timestamp       0x6FFF (28671)   1
 
-BatteryDischarging      0x69A1 (27041)   4           0 / 1 / 10 / 11
-State Before SoC Cont.
+BatteryDischarging State    0x69A1 (27041)   4           0 / 1 / 10 / 11
+(Before SoC Control)
 ```
