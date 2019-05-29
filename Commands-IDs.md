@@ -225,3 +225,36 @@ type                 entity      text2               Description
 - **`Set Max. Battery Discharging Current in Hybrid Mode`** (`Integer`) - *Unit: **`1 A`***
   - Example: *`type = 24116` `entity = 0` `text2 = 125`*  
     *This command will set the max. battery discharging current in hybrid mode to 125 A*
+
+---
+
+### **`Restart BatterX Program`**
+
+```
+type                 entity      text1                       text2
+
+0x51A1 (20897)          0
+```
+
+This command will kill and then automatically restart the batterX Program.
+
+#### Command Example
+
+`type = 20897` `entity = 0`
+
+---
+
+### **`Refresh Settings`**
+
+```
+type                 entity      text1                       text2
+
+0x51A0 (20896)          0
+```
+
+This command will resend/upload the settings table to the Cloud.  
+***Intended for use only by the batterX Portal.***
+
+#### Command Example
+
+`type = 20896` `entity = 0`
