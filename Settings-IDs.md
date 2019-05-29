@@ -233,7 +233,7 @@ BatteryMinSoC          0             Minimum Battery State-of-Charge in Hybrid M
 
 - **`Mode`** - (`Integer`) Can be **`0`** or **`1`** (Control Off / On)
 
-- **`V1`** - (`Integer`) Min. SoC % (Stop discharging if under) (Can be between 10 and 100 %)
+- **`V1`** - (`Integer`) Min. SoC % (Stop discharging if under) (Can be between 15 and 100 %)
 
 ***Note**: Reboot is required before changes take effect.*
 
