@@ -253,7 +253,7 @@ type                 entity      text1                       text2
 ```
 
 This command will resend/upload the settings table to the Cloud.  
-***Intended for use only by the batterX Portal.***
+*Intended for use only by the batterX Portal.*
 
 #### Command Example
 
