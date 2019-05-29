@@ -219,6 +219,26 @@ WinterCharge           0             Automatic battery charging if not fully cha
 
 ---
 
+### **`Min. Battery State-of-Charge`**
+
+```
+VarName              entity          Description
+
+BatteryMinSoC          0             Minimum Battery State-of-Charge in Hybrid Mode
+```
+
+**Uses Fields:**
+
+**`Mode`** **`V1`**
+
+- **`Mode`** - (`Integer`) Can be **`0`** or **`1`** (Control Off / On)
+
+- **`V1`** - (`Integer`) Min. SoC % (Stop discharging if under) (Can be between 10 and 100 %)
+
+***Note**: Reboot is required before changes take effect.*
+
+---
+
 ### **`Inverter Parameters`**
 
 ```
