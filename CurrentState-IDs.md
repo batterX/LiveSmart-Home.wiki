@@ -178,6 +178,5 @@ WinterCharge Status         0x6006 (24582)   1           Seconds until activatio
 
 CloudStream Timestamp       0x6FFF (28671)   1
 
-BatteryDischarging State    0x69A1 (27041)   4           0 / 1 / 10 / 11
-(Before SoC Control)
+Max AC Charging Current     0x6F01 (28417)   0           0.01 A
 ```
