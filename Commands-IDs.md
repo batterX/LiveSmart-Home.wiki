@@ -1,23 +1,3 @@
-### **`Control Switches`**
-
-```
-type                 entity      text1                       text2
-
-0x5100 (20736)          0        Switch Number 1|2|3|4       0=OFF 1=ON 2=TOGGLE
-```
-
-Using this Command you can turn On/Off the Switches.
-
-#### Command Example
-
-`type = 20736` `entity = 0` `text1 = 3` `text2 = 1`
-
-This command will turn `Switch 3` **`ON`**
-
-***Deprecation Notice**: The ability to disable logging data to the cloud will be removed soon.*
-
----
-
 ### **`Control Outputs`**
 
 ```
