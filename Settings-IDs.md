@@ -276,3 +276,20 @@ The `InverterParameters` use only the **`S1`** field to store the **value** or *
 
 
 - **`Max. Battery Discharging Current in Hybrid Mode`** (`Integer`) - *Unit: **`1 A`***
+
+---
+
+### **`E.Meter Injection Mode`**
+
+```
+VarName             entity          Description
+
+InjectionMode          0            Grid Injection Mode
+```
+
+**`Mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
+*`IF` **`0`** `->` OFF*  
+*`IF` **`1`** `->` EC-ON1*  
+*`IF` **`2`** `->` EC-ON2*
+
+***Note**: Reboot is required before changes take effect.*
