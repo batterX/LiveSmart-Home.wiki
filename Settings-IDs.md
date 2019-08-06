@@ -34,23 +34,6 @@ For example: **`17920 17922 17954`**
 
 ---
 
-### **`Inputs`**
-
-```
-VarName             entity          Description
-
-BxInPin                1            Input 1
-BxInPin                2            Input 2
-BxInPin                3            Input 3
-BxInPin                4            Input 4
-```
-
-The `Inputs` use only the **`Name`** field that displays the name/label of the `Input` in the `GPIO` tab of the LiveX Monitoring Platform.
-
-***Deprecation Notice**: The ability to assign names to the Inputs will be removed soon.*
-
----
-
 ### **`Outputs`**
 
 ```
