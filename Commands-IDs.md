@@ -238,3 +238,21 @@ This command will resend/upload the settings table to the Cloud.
 #### Command Example
 
 `type = 20896` `entity = 0`
+
+---
+
+### **`E.Meter Injection Mode`**
+
+```
+type                 entity      text2
+
+0x5100 (20736)          0        0=OFF 1=EC-ON1 2=EC-ON2
+```
+
+Using this Command you can turn change the grid injection mode of the Inverter.
+
+#### Command Example
+
+`type = 20736` `entity = 0` `text2 = 1`
+
+This command will set the `Grid Injection Mode` to **`EC-ON1`**
