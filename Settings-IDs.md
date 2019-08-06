@@ -15,54 +15,6 @@ You can get the `Version` by combining `V1`, `V2` and `V3`, as **`V1`.`V2`.`V3`*
 
 ---
 
-### **`Cloud Logging`**
-
-```
-VarName              entity          Description
-
-CloudLogging            0            Enable/Disable Logging Data to Cloud
-```
-
-By setting the **`Mode`** to **`0`**, the LiveX will stop sending and receiving any data to/from the batterX Cloud.
-
-Setting the **`Mode`** to **`1`** will re-establish the communication with the batterX Cloud.
-
-***Note**: Reboot is required before changes take effect.*
-
-***Deprecation Notice**: The ability to disable logging data to the cloud will be removed soon.*
-
----
-
-### **`Cloud Backup`**
-
-```
-VarName              entity          Description
-
-CloudBackup            0             Send the Monitoring Data to your own Cloud Server
-```
-
-**Uses Fields:**
-
-**`Mode`** **`V1`** **`S1`** **`S2`**
-
-- **`Mode`** - (`Integer`) Can be **`0`** or **`1`**  
-  *By setting the **`Mode`** to **`0`**, the LiveX will stop sending any data to your Cloud Server. Setting the **`Mode`** to **`1`** will re-establish the communication with your Cloud Server.*
-
-- **`V1`** - (`Integer`) Can be **`0`** or **`1`**  
-  *By setting the **`V1`** to **`1`**, the LiveX will send only the CurrentState table to your Cloud Server. By leaving the field empty (`null`) or setting it to **`0`** the data from all tables will be logged to your Cloud.*
-
-- **`S1`** - (`String`) This is the URL to the `CloudBackup.php` script on your server.  
-  *Example: `https://example.com/CloudBackup.php`*
-
-- **`S2`** - (`String`) This is the Apikey for the UPS  
-  *(same value as in the `CloudBackup.php` file)*
-
-***Note**: Reboot is required before changes take effect.*
-
-***Deprecation Notice**: The ability to directly send the monitoring data to your own cloud will be removed soon.*
-
----
-
 ### **`Ignore Warnings`**
 
 ```
@@ -79,23 +31,6 @@ The IDs in the **`S1`** field are typed as a `List of Integers` separated by spa
 For example: **`17920 17922 17954`**
 
 ***Note**: Reboot is required before changes take effect.*
-
----
-
-### **`Switches`**
-
-```
-VarName             entity          Description
-
-Switch                 1            Switch 1
-Switch                 2            Switch 2
-Switch                 3            Switch 3
-Switch                 4            Switch 4
-```
-
-The `Switches` use only the **`Name`** field that displays the name/label of the `Switch` in the `GPIO` tab of the LiveX Monitoring Platform.
-
-***Deprecation Notice**: The switches will be removed soon.*
 
 ---
 
