@@ -1,5 +1,5 @@
 ### Getting Started
-[Introduction & History](https://github.com/batterX/LiveSmart-Home/wiki)  
+[Introduction](https://github.com/batterX/LiveSmart-Home/wiki)  
 [Available APIs](https://github.com/batterX/LiveSmart-Home/wiki/Available-APIs)
 
 ### API Documentation
