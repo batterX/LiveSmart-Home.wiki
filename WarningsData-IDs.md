@@ -29,8 +29,8 @@ Voltage High Loss                                   0x4512 (17682)
 Voltage Low Loss                                    0x4513 (17683)
 Over Load                                           0x4561 (17761)
 Over Load L1                                        0x4562 (17762)
-Over Load L2                                        0x4562 (17763)
-Over Load L3                                        0x4562 (17764)
+Over Load L2                                        0x4563 (17763)
+Over Load L3                                        0x4564 (17764)
 ```
 
 ---
@@ -113,5 +113,6 @@ Discharge Soft Time Out                             0x4917 (18711)
 SPS Power Voltage Abnormal                          0x4918 (18712)
 AC Circuit Voltage Sample Error                     0x4919 (18713)
 
+CliX  - Automatic Bypass ON                         0x49E0 (18912)
 LiveX - Energy Meter Not Working                    0x49F0 (18928)
 ```
