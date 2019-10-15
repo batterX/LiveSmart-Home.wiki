@@ -1,5 +1,5 @@
 ### Get Current State
-The latest solar, input, output and battery measurements, updated every 5-10 seconds.
+The latest solar, input, output and battery measurements, updated every 5 seconds.
 
 ### Get History Data
 The inverter power measurements such as production, consumption, injection, etc. in a 5-minute resolution
