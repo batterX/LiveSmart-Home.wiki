@@ -39,7 +39,6 @@ Frequency               0xB62 (2914)    0           0.01 Hz
 ---
 
 ### **`Unprotected Load`**
-*Estimated values*
 
 ```
 Description             type            entity      Unit
@@ -49,6 +48,8 @@ Power L2                0xB52 (2898)    2           1    W
 Power L3                0xB53 (2899)    2           1    W
 Power Total             0xB61 (2913)    2           1    W
 ```
+
+**Estimated values*
 
 ---
 
