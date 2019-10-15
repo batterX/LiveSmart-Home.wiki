@@ -1,6 +1,6 @@
 List with the latest inverter warnings / faults
 
-URL: **`http://YOUR_IP_ADDRESS/api.php?get=warningsData&count=COUNT`**
+URL: **`http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&count=COUNT`**
 
 Method: **`GET`**
 
@@ -14,34 +14,26 @@ Response format: **`JSON`**
 ### Output Example
 
 ```
-[
-    {
-        "id": "327",
-        "value": "18928",
-        "logtime": "2018-08-08 07:28:05"
-    },
-    {
-        "id": "328",
-        "value": "17921 17408 17443 18928",
-        "logtime": "2018-08-08 12:02:10"
-    },
-    {
-        "id": "329",
-        "value": "18928",
-        "logtime": "2018-08-08 12:04:35"
-    }
-]
+[["2019-10-14 11:28:00","18928"],["2019-10-14 11:28:19","17921 17408 17443 18928"],["2019-10-14 12:13:33","18918"]]
 ```
 
 ### Output Parameters
 
-- **`id`** - The row number in the WarningsData table
+```
+[
+    [
+        "LOGTIME",
+        "VALUE"
+    ],
+    ...
+]
+```
 
-- **`value`** - (`List of Integers`) Space separated list with inverter warnings/faults active at time of the log
+- **`LOGTIME`** - (`String`) Timestamp when the warnings were logged.
 
-- **`logtime`** - (`DateTime`) Date & Time when the warnings were logged.
+- **`VALUE`** - (`String`) Space separated list with inverter warnings/faults active at time of the log
 
-The inverter warning/fault IDs from the `value` field are documented in the batterX ID Protocol.
+The inverter warning/fault IDs from the `VALUE` field are documented in the batterX ID Protocol.
 
 ---
 
@@ -51,7 +43,7 @@ The inverter warning/fault IDs from the `value` field are documented in the batt
 
 ```javascript
 $.ajax({
-	url: "http://YOUR_IP_ADDRESS/api.php?get=warningsData&count=3",
+	url: "http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&count=3",
 	success: function(response) {
 	    console.log(response);
 	}
@@ -61,7 +53,7 @@ $.ajax({
 **`PHP Example`**
 
 ```php
-$response = file_get_contents("http://YOUR_IP_ADDRESS/api.php?get=warningsData&count=3");
+$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&count=3");
 $jsonArray = json_decode($response, true);
 var_dump($jsonArray);
 ```
@@ -70,7 +62,7 @@ var_dump($jsonArray);
 
 ```python
 import requests
-response = requests.get("http://YOUR_IP_ADDRESS/api.php?get=warningsData&count=3")
+response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&count=3")
 jsonArray = response.json()
 print(jsonArray)
 ```
