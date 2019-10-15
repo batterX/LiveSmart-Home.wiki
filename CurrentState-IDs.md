@@ -1,4 +1,4 @@
-### **`Grid / Input - Inverter`**
+### **`UPS Input`**
 
 ```
 Description             type            entity      Unit
@@ -18,7 +18,7 @@ Frequency               0x162 (354)     1           0.01 Hz
 
 ---
 
-### **`Grid / Input - Energy Meter`**
+### **`Grid - Energy Meter`**
 
 ```
 Description             type            entity      Unit
@@ -39,6 +39,7 @@ Frequency               0xB62 (2914)    0           0.01 Hz
 ---
 
 ### **`Unprotected Load`**
+*Estimated values*
 
 ```
 Description             type            entity      Unit
@@ -51,7 +52,7 @@ Power Total             0xB61 (2913)    2           1    W
 
 ---
 
-### **`Protected Load`**
+### **`UPS Output - Protected Load`**
 
 ```
 Description             type            entity      Unit
@@ -119,19 +120,6 @@ Power L1                0xB51 (2897)    3           1    W
 Power L2                0xB52 (2898)    3           1    W
 Power L3                0xB53 (2899)    3           1    W
 Power Total             0xB61 (2913)    3           1    W
-```
-
----
-
-### **`Bus`**
-
-```
-Description             type            entity      Unit
-
-Voltage Minus-N         0x311 (785)     1           0.01 V
-Voltage Plus-N          0x312 (786)     1           0.01 V
-Current Minus           0x321 (801)     1           0.01 A
-Current Plus            0x322 (802)     1           0.01 A
 ```
 
 ---
