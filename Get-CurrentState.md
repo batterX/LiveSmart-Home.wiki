@@ -1,6 +1,6 @@
-Return the latest solar, input, output and battery measurements, updated every 5-10 seconds.
+Return the latest solar, input, output and battery measurements, updated every 5 seconds.
 
-URL: **`http://YOUR_IP_ADDRESS/api.php?get=currentState`**
+URL: **`http://LIVEX_IP_ADDRESS/api.php?get=currentstate`**
 
 Method: **`GET`**
 
@@ -27,7 +27,7 @@ Response format: **`JSON`**
 }
 ```
 
-- **`LOGTIME`** - (`String`) Date & Time when the measurements were logged  
+- **`LOGTIME`** - (`String`) Timestamp when the measurements were logged  
   *(Format: `YYYY-MM-DD hh:mm:ss`)*
 
 - **`TYPE`, `ENTITY`** - (`Integers`) Identifiers for the type of measurement  
@@ -43,7 +43,7 @@ Response format: **`JSON`**
 
 ```javascript
 $.ajax({
-	url: "http://YOUR_IP_ADDRESS/api.php?get=currentState",
+	url: "http://LIVEX_IP_ADDRESS/api.php?get=currentstate",
 	success: function(response) {
 	    console.log(response);
             alert("Total Solar Power: " + response["1634"]["0"] + " W");
@@ -54,7 +54,7 @@ $.ajax({
 **`PHP Example`**
 
 ```php
-$response = file_get_contents("http://192.168.178.234/api.php?get=currentState");
+$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=currentstate");
 $jsonObject = json_decode($response, true);
 echo "Total Solar Power: " . $jsonObject["1634"]["0"] . " W";
 ```
@@ -63,7 +63,7 @@ echo "Total Solar Power: " . $jsonObject["1634"]["0"] . " W";
 
 ```python
 import requests
-response = requests.get("http://YOUR_IP_ADDRESS/api.php?get=currentState")
+response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=currentstate")
 jsonObject = response.json()
 print(jsonObject)
 print("Total Solar Power: " + str(jsonObject["1634"]["0"]) + " W")
