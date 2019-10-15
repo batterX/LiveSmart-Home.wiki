@@ -125,7 +125,7 @@ Power Total             0xB61 (2913)    3           1    W
 
 ---
 
-### **`Inputs / Outputs / Switches / Commands`**
+### **`Inputs / Outputs / Commands`**
 
 ```
 Description                 type            entity      Unit
@@ -134,11 +134,6 @@ Input 1 State               0x911 (2321)    1           0 / 1 (Off/On)
 Input 2 State               0x911 (2321)    2           0 / 1 (Off/On)
 Input 3 State               0x911 (2321)    3           0 / 1 (Off/On)
 Input 4 State               0x911 (2321)    4           0 / 1 (Off/On)
-
-Switch 1 State              0x915 (2325)    1           0 / 1 (Off/On)
-Switch 2 State              0x915 (2325)    2           0 / 1 (Off/On)
-Switch 3 State              0x915 (2325)    3           0 / 1 (Off/On)
-Switch 4 State              0x915 (2325)    4           0 / 1 (Off/On)
 
 Output 1 State              0x921 (2337)    1           0 / 1 / 10 / 11 (Off / On / Forced-Off / Forced-On)
 Output 2 State              0x921 (2337)    2           0 / 1 / 10 / 11 (Off / On / Forced-Off / Forced-On)
