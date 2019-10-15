@@ -43,11 +43,11 @@ Response format: **`JSON`**
 
 ```javascript
 $.ajax({
-	url: "http://LIVEX_IP_ADDRESS/api.php?get=currentstate",
-	success: function(response) {
-	    console.log(response);
-            alert("Total Solar Power: " + response["1634"]["0"] + " W");
-	}
+    url: "http://LIVEX_IP_ADDRESS/api.php?get=currentstate",
+    success: function(response) {
+        console.log(response);
+        alert("Total Solar Power: " + response["1634"]["0"] + " W");
+    }
 });
 ```
 
