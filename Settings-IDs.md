@@ -73,12 +73,13 @@ BxOutPin               4            Output 4
 ### **`Inverter Commands`**
 
 ```
-VarName             entity          Description
+VarName               entity          Description
 
-GridInjection          0            Enable/Disable Grid Injection
-BatteryCharging        0            Enable/Disable Battery Charging
-BatteryChargingAC      0            Enable/Disable Battery Charging from AC
-BatteryDischarging     0            Enable/Disable Battery Discharging to Load
+GridInjection            0            Enable/Disable Grid Injection
+BatteryCharging          0            Enable/Disable Battery Charging
+BatteryChargingAC        0            Enable/Disable Battery Charging from AC
+BatteryDischarging       0            Enable/Disable Battery Discharging to Load
+BatteryDischargingAC     0            Enable/Disable Battery Discharging to Grid
 ```
 
 #### Uses Fields:
