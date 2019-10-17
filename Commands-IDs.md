@@ -19,13 +19,14 @@ This command will turn `Output 3` **`ON`**
 ### **`Control Inverter Commands`**
 
 ```
-type                 entity      text1                       text2
+type                 entity      text1                         text2
 
-0x5102 (20738)          0        Parameter Number 1|2|3|4    0=OFF 1=ON 2=AUTO
+0x5102 (20738)          0        Parameter Number 1|2|3|4|5    0=OFF 1=ON 2=AUTO
                                  1 = GridInjection
                                  2 = BatteryCharging
                                  3 = BatteryChargingAC
                                  4 = BatteryDischarging
+                                 5 = BatteryDischargingAC
 ```
 
 Using this Command you can change the predefined Inverter Parameters.
