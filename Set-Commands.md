@@ -1,6 +1,6 @@
-Send commands to the Live&Smart. Control everything, from outputs to almost all internal inverter parameters. Currently only one command per request can be sent.
+Send commands to the liveX. Control everything, from outputs to almost all internal inverter parameters. Currently only one command per request can be sent.
 
-URL: **`http://YOUR_IP_ADDRESS/api.php?set=command&type=TYPE&entity=ENTITY&text1=TEXT1&text2=TEXT2`**
+URL: **`http://LIVEX_IP_ADDRESS/api.php?set=command&type=TYPE&entity=ENTITY&text1=TEXT1&text2=TEXT2`**
 
 Method: **`GET`**
 
@@ -10,7 +10,7 @@ Request Parameters:
 
 - **`entity`** - (`Integer | Optional | Default: 0`) Command identifier, documented in the batterX ID Protocol
 
-- **`text1`**, **`text2`** - (`Strings | Optional | Default: ""`) Documented in the batterX ID
+- **`text1`**, **`text2`** - (`Strings | Optional | Default: ""`) Documented in the batterX ID Protocol
 
 Response format: **`BOOLEAN`**
 
@@ -35,7 +35,7 @@ Returns empty string when command could not be inserted in the queue.
 
 ```javascript
 $.ajax({
-    url: "http://YOUR_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1",
+    url: "http://LIVEX_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1",
     success: function(response) {
         console.log(response);
     }
@@ -45,7 +45,7 @@ $.ajax({
 **`PHP Example`**
 
 ```php
-$response = file_get_contents("http://YOUR_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1");
+$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1");
 var_dump($response);
 ```
 
@@ -53,6 +53,6 @@ var_dump($response);
 
 ```python
 import requests
-response = requests.get("http://YOUR_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1")
+response = requests.get("http://LIVEX_IP_ADDRESS/api.php?set=command&type=20736&text1=1&text2=1")
 print(response)
 ```
