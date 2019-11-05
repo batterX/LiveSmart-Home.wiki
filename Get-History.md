@@ -1,6 +1,6 @@
 List with historical power data (production/consumption) for selected date range, in 5 minute intervals.
 
-URL: **`http://LIVEX_IP_ADDRESS/api.php?get=historydata&from=YYYYMMDD&to=YYYYMMDD`**
+URL: **`http://LIVEX_IP_ADDRESS/api.php?get=history&from=YYYYMMDD&to=YYYYMMDD`**
 
 Method: **`GET`**
 
@@ -68,7 +68,7 @@ Response format: **`JSON`**
 
 ```javascript
 $.ajax({
-	url: "http://LIVEX_IP_ADDRESS/api.php?get=historydata&from=20190903&to=20190904",
+	url: "http://LIVEX_IP_ADDRESS/api.php?get=history&from=20190903&to=20190904",
 	success: function(response) {
 	    console.log(response);
 	}
@@ -78,7 +78,7 @@ $.ajax({
 **`PHP Example`**
 
 ```php
-$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=historydata&from=20190903&to=20190904");
+$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=history&from=20190903&to=20190904");
 $jsonArray = json_decode($response, true);
 var_dump($jsonArray);
 ```
@@ -87,7 +87,7 @@ var_dump($jsonArray);
 
 ```python
 import requests
-response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=historydata&from=20190903&to=20190904")
+response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=history&from=20190903&to=20190904")
 jsonArray = response.json()
 print(jsonArray)
 ```
