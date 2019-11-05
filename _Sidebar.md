@@ -7,7 +7,7 @@
 [Get History](https://github.com/batterX/LiveSmart-Home/wiki/Get-History)  
 [Get Warnings](https://github.com/batterX/LiveSmart-Home/wiki/Get-Warnings)  
 [Get Settings](https://github.com/batterX/LiveSmart-Home/wiki/Get-Settings)  
-[Send Commands](https://github.com/batterX/LiveSmart-Home/wiki/Send-Commands)
+[Set Commands](https://github.com/batterX/LiveSmart-Home/wiki/Set-Commands)
 
 ### ID Protocol
 [CurrentState](https://github.com/batterX/LiveSmart-Home/wiki/CurrentState-IDs)  
