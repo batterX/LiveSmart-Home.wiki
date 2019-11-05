@@ -55,7 +55,7 @@ BxOutPin               4            Output 4
   *`IF` **`0`** `->` The `Output` will always stay `LOW`*  
   *`IF` **`1`** `->` The `Output` will be set to `LOW` or `HIGH` according to the `Statement` from field **`s1`***
 
-- **`s1`** - (`String`) Statement that is created using the Local `Service` Menu of the Live&Smart
+- **`s1`** - (`String`) Statement that is created using the Local `Service` Menu of the liveX
 
 - **`s4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Output.  
   *The minimum amount of time that the Output must stay `HIGH` before it can be turned off (`LOW`). During this time the `Statement` is not being evaluated*
@@ -95,7 +95,7 @@ BatteryDischargingAC     0            Enable/Disable Battery Discharging to Grid
   *`=> IF Statement returned` **`TRUE`** `->` The `Inverter Setting` will be set to `DISABLED`*  
   *`=> IF Statement returned` **`FALSE`** `->` The `Inverter Setting` will be set to `ENABLED`*
 
-- **`s1`** - (`String`) Statement that is created using the `Service` Menu of the Live&Smart
+- **`s1`** - (`String`) Statement that is created using the `Service` Menu of the liveX
 
 - **`v4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Inverter Setting.  
   *The minimum amount of time that the Inverter Setting must stay `Active` before it can be deactivated. During this time the `Statement` is not being evaluated*
