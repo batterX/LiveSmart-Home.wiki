@@ -45,20 +45,20 @@ Response format: **`JSON`**
 
 - **`LOGTIME`** - (`String`) Timestamp when the data was logged.
 
-- **`BATTERY_VOLTAGE_MINUS`** - (`Integer` or `null`) Average voltage of the minus side of the batteries
-- **`BATTERY_VOLTAGE_PLUS`** - (`Integer` or `null`) Average voltage of the plus side of the batteries
-- **`BATTERY_LEVEL_MINUS`** - (`Integer` or `null`) Average battery level for the minus side of the batteries
-- **`BATTERY_LEVEL_PLUS`** - (`Integer` or `null`) Average battery level for the plus side of the batteries
-- **`BATTERY_POWER_FROM`** - (`Integer` or `null`) Average battery discharging power
-- **`BATTERY_POWER_TO`** - (`Integer` or `null`) Average battery charging power
-- **`INPUT_POWER_FROM`** - (`Integer` or `null`) Average power imported from the input of the UPS
-- **`INPUT_POWER_TO`** - (`Integer` or `null`) Average power exported to the input of the UPS
-- **`GRID_POWER_FROM`** - (`Integer` or `null`) Average power imported from the grid, measured by the Energy Meter
-- **`GRID_POWER_TO`** - (`Integer` or `null`) Average power exported to the grid, measured by the Energy Meter
-- **`LOAD_POWER`** - (`Integer` or `null`) Average power of the protected output
-- **`HOUSE_POWER`** - (`Integer` or `null`) Average power of the unprotected load, connected between the Energy Meter and the UPS Input
-- **`SOLAR_POWER`** - (`Integer` or `null`) Average solar power of the UPS
-- **`EXTSOL_POWER`** - (`Integer` or `null`) Average solar power of external solar devices, measured by Energy Meter
+- **`BATTERY_VOLTAGE_MINUS`** - (`Integer` or `null`) Voltage of the minus side of the batteries
+- **`BATTERY_VOLTAGE_PLUS`** - (`Integer` or `null`) Voltage of the plus side of the batteries
+- **`BATTERY_LEVEL_MINUS`** - (`Integer` or `null`) Battery level for the minus side of the batteries
+- **`BATTERY_LEVEL_PLUS`** - (`Integer` or `null`) Battery level for the plus side of the batteries
+- **`BATTERY_POWER_FROM`** - (`Integer` or `null`) Battery discharging power
+- **`BATTERY_POWER_TO`** - (`Integer` or `null`) Battery charging power
+- **`INPUT_POWER_FROM`** - (`Integer` or `null`) Power imported from the input of the UPS
+- **`INPUT_POWER_TO`** - (`Integer` or `null`) Power exported to the input of the UPS
+- **`GRID_POWER_FROM`** - (`Integer` or `null`) Power imported from the grid, measured by the Energy Meter
+- **`GRID_POWER_TO`** - (`Integer` or `null`) Power exported to the grid, measured by the Energy Meter
+- **`LOAD_POWER`** - (`Integer` or `null`) Power of the protected output
+- **`HOUSE_POWER`** - (`Integer` or `null`) Power of the unprotected load, connected between the Energy Meter and the UPS Input
+- **`SOLAR_POWER`** - (`Integer` or `null`) Solar power of the UPS
+- **`EXTSOL_POWER`** - (`Integer` or `null`) Solar power of external solar devices, measured by Energy Meter
 
 ---
 
