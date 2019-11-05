@@ -1,33 +1,33 @@
 ### **`Software Version`**
 
 ```
-VarName              entity          Description
+VarName              Entity          Description
 
 Version                 0            Software Version
 ```
 
-The Software `Version` of the LiveX has the format `Year` . `Month` . `Release`
+The Software `Version` of the liveX has the format `Year` . `Month` . `Release`
 
 For example, the version published in May 2019 has the version number `v19.5.1`  
 If another version is published in the same month, it will be `v19.5.2`
 
-You can get the `Version` by combining `V1`, `V2` and `V3`, as **`V1`.`V2`.`V3`**
+You can get the `Version` by combining the fields `v1`, `v2` and `v3`, as **`v1`.`v2`.`v3`**
 
 ---
 
 ### **`Ignore Warnings`**
 
 ```
-VarName              entity          Description
+VarName              Entity          Description
 
-IgnoreWarnings          0            Ignore Warning IDs typed in S1
+IgnoreWarnings          0            Ignore Warning IDs typed in field s1
 ```
 
-The Warning IDs typed in the **`S1`** field will be completely ignored by the LiveX Software, which means, they will not be logged locally, nor will they be sent over to the Cloud.
+The Warning IDs typed in the **`s1`** field will be completely ignored by the liveX Software, which means, they will not be logged locally, nor will they be sent over to the cloud.
 
 This can be useful, for example, when you have only one MPPT string connected to the inverter and you do not want to see the `Solar 2 Loss` (ID: `17922`) warning all the time.
 
-The IDs in the **`S1`** field are typed as a `List of Integers` separated by space.  
+The IDs in the **`s1`** field are typed as a `List of Integers` separated by space.  
 For example: **`17920 17922 17954`**
 
 ***Note**: Reboot is required before changes take effect.*
@@ -37,7 +37,7 @@ For example: **`17920 17922 17954`**
 ### **`Outputs`**
 
 ```
-VarName             entity          Description
+VarName             Entity          Description
 
 BxOutPin               1            Output 1
 BxOutPin               2            Output 2
@@ -47,23 +47,23 @@ BxOutPin               4            Output 4
 
 #### Uses Fields:
 
-**`Name`** **`Mode`** **`V4`** **`V5`** **`V6`** **`S1`**
+**`name`** **`mode`** **`v4`** **`v5`** **`v6`** **`s1`**
 
-- **`Name`** - (`String`) Label of the Output, displayed in the `GPIO` screen
+- **`name`** - (`String`) Label of the Output, displayed in the `GPIO` screen
 
-- **`Mode`** - (`Integer`) Can be **`0`** or **`1`**  
+- **`mode`** - (`Integer`) Can be **`0`** or **`1`**  
   *`IF` **`0`** `->` The `Output` will always stay `LOW`*  
-  *`IF` **`1`** `->` The `Output` will be set to `LOW` or `HIGH` according to the `Statement` from field **`S1`***
+  *`IF` **`1`** `->` The `Output` will be set to `LOW` or `HIGH` according to the `Statement` from field **`s1`***
 
-- **`S1`** - (`String`) Statement that is created using the Local `Service` Menu of the Live&Smart
+- **`s1`** - (`String`) Statement that is created using the Local `Service` Menu of the Live&Smart
 
-- **`V4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Output.  
+- **`s4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Output.  
   *The minimum amount of time that the Output must stay `HIGH` before it can be turned off (`LOW`). During this time the `Statement` is not being evaluated*
 
-- **`V5`** - (`Integer | Unit: seconds`) Switch-off delay for the Output.  
+- **`v5`** - (`Integer | Unit: seconds`) Switch-off delay for the Output.  
   *The Statement must be `FALSE` during the entire time, before the Output gets turned off (`LOW`)*
 
-- **`V6`** - (`Integer | Unit: seconds`) Switch-on delay for the Output.  
+- **`v6`** - (`Integer | Unit: seconds`) Switch-on delay for the Output.  
   *The Statement must be `TRUE` during the entire time, before the Output gets turned on (`HIGH`)*
 
 ***Note**: Reboot is required before changes take effect.*
@@ -73,7 +73,7 @@ BxOutPin               4            Output 4
 ### **`Inverter Commands`**
 
 ```
-VarName               entity          Description
+VarName               Entity          Description
 
 GridInjection            0            Enable/Disable Grid Injection
 BatteryCharging          0            Enable/Disable Battery Charging
@@ -84,26 +84,26 @@ BatteryDischargingAC     0            Enable/Disable Battery Discharging to Grid
 
 #### Uses Fields:
 
-**`Mode`** **`V4`** **`V5`** **`V6`** **`S1`**
+**`mode`** **`v4`** **`v5`** **`v6`** **`s1`**
 
-- **`Mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
+- **`mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
   *`IF` **`0`** `->` The `Command` will be ignored*  
-  *`IF` **`1`** `->` The `Statement` from field `S1` will be evaluated and*  
+  *`IF` **`1`** `->` The `Statement` from field `s1` will be evaluated and*  
   *`=> IF Statement returned` **`TRUE`** `->` The `Inverter Setting` will be set to `ENABLED`*  
   *`=> IF Statement returned` **`FALSE`** `->` The `Inverter Setting` will be set to `DISABLED`*  
-  *`IF` **`2`** `->` The `Statement` from field `S1` will be evaluated and*  
+  *`IF` **`2`** `->` The `Statement` from field `s1` will be evaluated and*  
   *`=> IF Statement returned` **`TRUE`** `->` The `Inverter Setting` will be set to `DISABLED`*  
   *`=> IF Statement returned` **`FALSE`** `->` The `Inverter Setting` will be set to `ENABLED`*
 
-- **`S1`** - (`String`) Statement that is created using the `Service` Menu of the Live&Smart
+- **`s1`** - (`String`) Statement that is created using the `Service` Menu of the Live&Smart
 
-- **`V4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Inverter Setting.  
+- **`v4`** - (`Integer | Unit: seconds`) Minimum-Active-Time for the Inverter Setting.  
   *The minimum amount of time that the Inverter Setting must stay `Active` before it can be deactivated. During this time the `Statement` is not being evaluated*
 
-- **`V5`** - (`Integer | Unit: seconds`) Switch-off delay for the Inverter Setting.  
+- **`v5`** - (`Integer | Unit: seconds`) Switch-off delay for the Inverter Setting.  
   *The Statement must be `FALSE` during the entire time, before the Inverter Setting gets deactivated*
 
-- **`V6`** - (`Integer | Unit: seconds`) Switch-on delay for the Inverter Setting.  
+- **`v6`** - (`Integer | Unit: seconds`) Switch-on delay for the Inverter Setting.  
   *The Statement must be `TRUE` during the entire time, before the Inverter Setting gets activated*
 
 ***Note**: Reboot is required before changes take effect.*
@@ -113,25 +113,25 @@ BatteryDischargingAC     0            Enable/Disable Battery Discharging to Grid
 ### **`Winter Charge`**
 
 ```
-VarName              entity          Description
+VarName              Entity          Description
 
 WinterCharge           0             Automatic battery charging if not fully charged for certain time
 ```
 
 **Uses Fields:**
 
-**`V1`** **`V2`** **`V3`** **`V4`** **`V5`**
+**`v1`** **`v2`** **`v3`** **`v4`** **`v5`**
 
-- **`V1`** - (`Integer`) Charging Current in Amp x0.01 (Example: 5A = 500)  
+- **`v1`** - (`Integer`) Charging Current in Amp x0.01 (Example: 5A = 500)  
   *Not applicable for the batterX Home Systems*
 
-- **`V2`** - (`Integer`) Time in seconds without full batteries before starting WinterCharge
+- **`v2`** - (`Integer`) Time in seconds without full batteries before starting WinterCharge
 
-- **`V3`** - (`Integer`) Maximum duration of WinterCharge in seconds before WinterCharge stop
+- **`v3`** - (`Integer`) Maximum duration of WinterCharge in seconds before WinterCharge stop
 
-- **`V4`** - (`Integer`) Maximum battery voltage in Volt x0.01 before WinterCharge stop
+- **`v4`** - (`Integer`) Maximum battery voltage in Volt x0.01 before WinterCharge stop
 
-- **`V5`** - (`Integer`) Minimum battery current in Amp x0.01 before WinterCharge stop  
+- **`v5`** - (`Integer`) Minimum battery current in Amp x0.01 before WinterCharge stop  
   *Applicable only for the batterX Home Systems*
 
 ***Note**: Reboot is required before changes take effect.*
@@ -141,18 +141,18 @@ WinterCharge           0             Automatic battery charging if not fully cha
 ### **`Min. Battery State-of-Charge`**
 
 ```
-VarName              entity          Description
+VarName              Entity          Description
 
 BatteryMinSoC          0             Minimum Battery State-of-Charge in Hybrid Mode
 ```
 
 **Uses Fields:**
 
-**`Mode`** **`V1`**
+**`mode`** **`v1`**
 
-- **`Mode`** - (`Integer`) Can be **`0`** or **`1`** (Control Off / On)
+- **`mode`** - (`Integer`) Can be **`0`** or **`1`** (Control Off / On)
 
-- **`V1`** - (`Integer`) Min. SoC % (Stop discharging if under) (Can be between 15 and 100 %)
+- **`v1`** - (`Integer`) Min. SoC % (Stop discharging if under) (Can be between 15 and 100 %)
 
 ***Note**: Reboot is required before changes take effect.*
 
@@ -161,7 +161,7 @@ BatteryMinSoC          0             Minimum Battery State-of-Charge in Hybrid M
 ### **`Inverter Parameters`**
 
 ```
-VarName             entity          Description
+VarName             Entity          Description
 
 InverterParameters     0            Inverter DateTime
 InverterParameters     1            Flag Status
@@ -187,7 +187,7 @@ InverterParameters    33            Battery Discharging Voltage
 InverterParameters    34            Max. Battery Discharging Current in Hybrid Mode
 ```
 
-The `InverterParameters` use only the **`S1`** field to store the **value** or **list of values** (comma separated) of the `Parameter`. These values are displayed in the `Inverter Parameters` tab of the Live&Smart Service Menu.
+The `InverterParameters` use only the **`s1`** field to store the **value** or **list of values** (comma separated) of the `Parameter`. These values are displayed in the `Settings` tab of the liveX Service Menu.
 
 - **`Inverter DateTime`** (`Integer`) - *Format: **`YYYYMMDDhhmmss`***
 
@@ -283,12 +283,12 @@ The `InverterParameters` use only the **`S1`** field to store the **value** or *
 ### **`E.Meter Injection Mode`**
 
 ```
-VarName             entity          Description
+VarName             Entity          Description
 
 InjectionMode          0            Grid Injection Mode
 ```
 
-**`Mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
+**`mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
 *`IF` **`0`** `->` OFF*  
 *`IF` **`1`** `->` EC-ON1*  
 *`IF` **`2`** `->` EC-ON2*
