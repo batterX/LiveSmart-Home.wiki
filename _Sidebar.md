@@ -4,7 +4,7 @@
 
 ### API Documentation
 [Get CurrentState](https://github.com/batterX/LiveSmart-Home/wiki/Get-CurrentState)  
-[Get HistoryData](https://github.com/batterX/LiveSmart-Home/wiki/Get-HistoryData)  
+[Get HistoryData](https://github.com/batterX/LiveSmart-Home/wiki/Get-History)  
 [Get WarningsData](https://github.com/batterX/LiveSmart-Home/wiki/Get-WarningsData)  
 [Get Settings](https://github.com/batterX/LiveSmart-Home/wiki/Get-Settings)  
 [Send Commands](https://github.com/batterX/LiveSmart-Home/wiki/Send-Commands)
