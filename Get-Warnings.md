@@ -1,6 +1,6 @@
 List with the latest inverter warnings / faults
 
-URL: **`http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&from=YYYYMMDD`**
+URL: **`http://LIVEX_IP_ADDRESS/api.php?get=warnings&from=YYYYMMDD`**
 
 Method: **`GET`**
 
@@ -43,7 +43,7 @@ The inverter warning/fault IDs from the `VALUE` fields are documented in the bat
 
 ```javascript
 $.ajax({
-	url: "http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&from=20191014",
+	url: "http://LIVEX_IP_ADDRESS/api.php?get=warnings&from=20191014",
 	success: function(response) {
 	    console.log(response);
 	}
@@ -53,7 +53,7 @@ $.ajax({
 **`PHP Example`**
 
 ```php
-$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&from=20191014");
+$response = file_get_contents("http://LIVEX_IP_ADDRESS/api.php?get=warnings&from=20191014");
 $jsonArray = json_decode($response, true);
 var_dump($jsonArray);
 ```
@@ -62,7 +62,7 @@ var_dump($jsonArray);
 
 ```python
 import requests
-response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=warningsdata&from=20191014")
+response = requests.get("http://LIVEX_IP_ADDRESS/api.php?get=warnings&from=20191014")
 jsonArray = response.json()
 print(jsonArray)
 ```
