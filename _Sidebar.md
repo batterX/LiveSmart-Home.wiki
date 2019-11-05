@@ -12,4 +12,4 @@
 [CurrentState](https://github.com/batterX/LiveSmart-Home/wiki/CurrentState-IDs)  
 [History](https://github.com/batterX/LiveSmart-Home/wiki/History-IDs)  
 [Warnings](https://github.com/batterX/LiveSmart-Home/wiki/Warnings-IDs)  
-[Settings](https://github.com/batterX/LiveSmart-Home/wiki/Settings-IDs)
+[Settings](https://github.com/batterX/LiveSmart-Home/wiki/Settings-IDs)  
