@@ -288,9 +288,13 @@ VarName             Entity          Description
 InjectionMode          0            Grid Injection Mode
 ```
 
-**`mode`** - (`Integer`) Can be **`0`**, **`1`** or **`2`**  
+**`mode`** - (`Integer`) Injection Mode (Can be **`0`**, **`1`** or **`2`**)  
 *`IF` **`0`** `->` OFF*  
 *`IF` **`1`** `->` EC-ON1*  
 *`IF` **`2`** `->` EC-ON2*
+
+**`v6`** - (`Integer`) Injection Phase (Can be **`0`**, **`1`**, **`2`**, **`3`**)  
+*Energy Meter Phase to which the Inverter is connected*  
+*This option works only with single-phase Inverters*  
 
 ***Note**: Reboot is required before changes take effect.*
