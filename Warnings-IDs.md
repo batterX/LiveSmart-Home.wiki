@@ -27,10 +27,14 @@ Description                                         ID
 Short                                               0x4501 (17665)
 Voltage High Loss                                   0x4512 (17682)
 Voltage Low Loss                                    0x4513 (17683)
-Over Load                                           0x4561 (17761)
-Over Load L1                                        0x4562 (17762)
-Over Load L2                                        0x4563 (17763)
-Over Load L3                                        0x4564 (17764)
+Overload Fault                                      0x4561 (17761)
+Overload Fault L1                                   0x4562 (17762)
+Overload Fault L2                                   0x4563 (17763)
+Overload Fault L3                                   0x4564 (17764)
+Overload Warning                                    0x4565 (17765)
+Overload Warning L1                                 0x4566 (17766)
+Overload Warning L2                                 0x4567 (17767)
+Overload Warning L3                                 0x4568 (17768)
 ```
 
 ---
