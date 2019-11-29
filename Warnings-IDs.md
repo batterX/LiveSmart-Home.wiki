@@ -118,5 +118,6 @@ SPS Power Voltage Abnormal                          0x4918 (18712)
 AC Circuit Voltage Sample Error                     0x4919 (18713)
 
 CliX  - Automatic Bypass ON                         0x49E0 (18912)
+CliX  - Overload in Battery Mode, Output OFF        0x49E1 (18913)
 LiveX - Energy Meter Not Working                    0x49F0 (18928)
 ```
